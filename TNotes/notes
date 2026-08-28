@@ -1,0 +1,21 @@
+## npm cors:  establish connection between frontend and server
+
+## npm i express nodemon dotenv mongoose cors cookie-parser jsonwebtoken 
+
+## front end creation
+## npm create vite@latest
+## npm i tailwindcss @tailwindcss/vite
+## npm i react-router-dom react-icon axios
+## npm i motion
+## npm install firebase
+## npm install firebase axios react-redux @reduxjs/toolkit
+## npm install react-icons  
+## npm i multer 
+## npm i axios 
+## npm i pdfjs-dist
+##  npm i react-circular-progressbar
+##  npm i recharts
+## npm i jspdf jspdf-autotable
+## npm i razorpay
+## npm install @alptugidin/react-circular-progress-bar
+## npm install html2canvas-pro jspdf
