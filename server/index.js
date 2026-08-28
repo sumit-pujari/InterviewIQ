@@ -30,8 +30,6 @@ app.use('/api/payment',paymentRouter)
 
 
 
-connectDb().then(() => {
-    app.listen(PORT, () => {
-        console.log(`Server started at ${PORT}`);
-    });
-});
+connectDb();
+
+export default app;
