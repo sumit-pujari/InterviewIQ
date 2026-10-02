@@ -163,14 +163,6 @@ Open `http://localhost:5173`. The backend API runs at `http://localhost:8000`.
 
 ---
 
-## 📜 License
 
-This project is licensed under the ISC License.
-
-## 👤 Author
-
-Developed by **Sumit Pujari** ([@sumitpujari](https://github.com/sumit-pujari)).
-
----
 
 >
